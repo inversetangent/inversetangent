@@ -11,8 +11,8 @@ I am a Cyber-security undergraduate student (emphasis in CS) focused on learning
 
 ### Security Labs
 
-- **[pentest-lab](https://github.com/inversetangent/pentest-lab)** - Self-built VBox penetration testing lab with segmented network attacks against Metasploitable2 and Windows 10 with Debian router.
-- **[honeypot-lab](https://github.com/inversetangent/honeypot-lab) - Hosted through DigitalOcean droplets used Cowrie SSH/Telnet honeypot where Wazuh agent forwarded Cowrie data to Wazuh SIEM. Custom detection rules and dashboard implemented. 
+- **[Penetration-Testing-Lab](https://github.com/inversetangent/pentest-lab)** - Self-built VBox penetration testing lab with segmented network attacks against Metasploitable2 and Windows 10 with Debian router.
+- **[Honeypot-Lab](https://github.com/inversetangent/honeypot-lab)** - Hosted through DigitalOcean droplets used Cowrie SSH/Telnet honeypot where Wazuh agent forwarded Cowrie data to Wazuh SIEM. Custom detection rules and dashboard implemented. 
 
 
 
