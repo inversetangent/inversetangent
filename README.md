@@ -1,16 +1,20 @@
-## Hi there 👋
+### Hey anyone visiting this page!
+### About Me
 
-<!--
-**inversetangent/inversetangent** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I am a Cyber-security undergraduate student (emphasis in CS) focused on learning defensive security, cloud architecture, and programming. I'm very interested as well to learn about offensive security when I can. 
 
-Here are some ideas to get you started:
+- **Labs Built Include:** Home pentesting lab and Cowrie Honeypot with Wazuh SIEM monitoring events taking place in honeypot with custom rules.
+- **Currently Studying for:** CompTIA Security+ & AWS Solutions Architect
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Skills & tools
+[![My Skills](https://skillicons.dev/icons?i=python,cpp,linux,git,bash)](https://skillicons.dev)
+
+### Security Labs
+
+- **[pentest-lab](https://github.com/inversetangent/pentest-lab)** - Self-built VBox penetration testing lab with segmented network attacks against Metasploitable2 and Windows 10 with Debian router.
+- **[honeypot-lab](https://github.com/inversetangent/honeypot-lab) - Hosted through DigitalOcean droplets used Cowrie SSH/Telnet honeypot where Wazuh agent forwarded Cowrie data to Wazuh SIEM. Custom detection rules and dashboard implemented. 
+
+
+
+
+
